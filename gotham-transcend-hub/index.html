@@ -1,12 +1,12 @@
 
-
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Gotham Tech × Transcend – Partnership Hub</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&amp;family=Outfit:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <style>
 /* ═══════════════════════════════════════
    VARIABLES
@@ -1795,1098 +1795,168 @@ a.resource-card:hover {
   font-weight: 700;
 }
 .ss-tl-item.tl-dim { color: var(--text-soft); font-style: italic; }
-</style>
+
+.hub-link{display:inline-block;color:#087e70;font-weight:600;margin:12px 16px 0 0;text-decoration:none}.hub-link:hover{text-decoration:underline}.quick-links{display:flex;flex-wrap:wrap;gap:12px}.quick-links .hub-link{background:white;border:1px solid var(--border);border-radius:9px;padding:12px 16px;margin:0}.table-wrap{overflow-x:auto;margin:20px 0}.table-wrap table{width:100%;border-collapse:collapse;background:white;font-size:14px}.table-wrap th{background:var(--navy);color:white;text-align:left}.table-wrap td,.table-wrap th{padding:13px 16px;border-bottom:1px solid var(--border);vertical-align:top}.note{font-size:13px;color:var(--text-mid);margin-top:18px}.content-section>p{margin-top:16px;max-width:780px}.section-label{color:#087e70}.hero-dark .badge{color:var(--teal)}.sidebar a{color:rgba(255,255,255,.75)}a:focus-visible,button:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}@media(max-width:768px){.hero-dark{padding-top:80px}.content-section{padding-top:32px;padding-bottom:32px}.sidebar{transition:transform .2s}.mobile-toggle[aria-expanded=true]{left:calc(var(--sidebar-w) + 8px)}.table-wrap td,.table-wrap th{padding:10px}.hero-dark h1{font-size:38px}}</style>
 </head>
 <body>
-
 <!-- ═══ MOBILE TOGGLE ═══ -->
-<button class="mobile-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open')">
-  <span></span><span></span><span></span>
+<button aria-expanded="false" aria-label="Toggle navigation" class="mobile-toggle" onclick="this.setAttribute('aria-expanded',document.querySelector('.sidebar').classList.toggle('open'))">
+<span></span><span></span><span></span>
 </button>
-
 <!-- ═══ SIDEBAR ═══ -->
-<nav class="sidebar">
-  <div class="sidebar-brand">
-    <div class="logo-circle">GT</div>
-    <div>
-      <span>×</span>
-      <span class="brand-name">Transcend</span>
-    </div>
-  </div>
-
-  <div class="sidebar-section">Hub</div>
-  <a class="active" onclick="showPage('welcome')">
-    <span class="nav-icon teal">🏠</span>Welcome
-  </a>
-  <a onclick="showPage('team')">
-    <span class="nav-icon teal">👥</span>Our Team
-  </a>
-  <a onclick="showPage('executive')">
-    <span class="nav-icon teal">📊</span>Roadmap
-  </a>
-  <a onclick="showPage('implementation')">
-    <span class="nav-icon teal">🗺️</span>Implementation Plan
-  </a>
-
-  <div class="sidebar-section">Phases of Work</div>
-  <a onclick="showPage('phase1')">
-    <span class="nav-icon num">1</span>Current State
-  </a>
-  <a onclick="showPage('phase2')">
-    <span class="nav-icon num">2</span>Playbook
-  </a>
-  <a onclick="showPage('phase3')">
-    <span class="nav-icon num">3</span>Scope &amp; Sequence
-  </a>
-  <a onclick="showPage('phase4')">
-    <span class="nav-icon num">4</span>Professional Learning
-  </a>
-
-  <div class="sidebar-section">Resources</div>
-  <a onclick="showPage('resources')">
-    <span class="nav-icon teal">📁</span>Resource Library
-  </a>
-  <a onclick="showPage('resourcedrop')">
-    <span class="nav-icon teal">📤</span>Resource Drop
-  </a>
-</nav>
-
+<nav class="sidebar"><div class="sidebar-brand">
+<div class="logo-circle">GT</div>
+<div>
+<span>×</span>
+<span class="brand-name">Transcend</span>
+</div>
+</div><div class="sidebar-section">Partnership · 2026–27</div><a data-page="welcome" href="#welcome"><span class="nav-icon teal">1</span>Home</a><a data-page="executive" href="#executive"><span class="nav-icon teal">2</span>Vision &amp; Roadmap</a><a data-page="implementation" href="#implementation"><span class="nav-icon teal">3</span>Implementation &amp; Evidence</a><a data-page="phase3" href="#phase3"><span class="nav-icon teal">4</span>DEEDS Pilots &amp; Expansion</a><a data-page="phase4" href="#phase4"><span class="nav-icon teal">5</span>Professional Learning</a><a data-page="team" href="#team"><span class="nav-icon teal">6</span>Partnership Workspace</a><a data-page="resources" href="#resources"><span class="nav-icon teal">7</span>Archive</a><div class="sidebar-section">Teacher resources</div><a href="https://sites.google.com/schools.nyc.gov/gothamtechhighschool/home" rel="noopener noreferrer" target="_blank">Instructional Playbook ↗</a></nav>
 <!-- ═══ MAIN CONTENT ═══ -->
 <div class="main">
-
-  <!-- ══════════════════════════════════
+<!-- ══════════════════════════════════
        WELCOME PAGE
        ══════════════════════════════════ -->
-  <div id="welcome" class="page active">
-    <div class="hero-dark">
-      <div class="brand-header">
-        <div class="logo-circle-lg">GOTHAM<br>TECH</div>
-        <span class="x-mark">×</span>
-        <span class="partner-label">Transcend</span>
-      </div>
-      <div class="badge">2026–2027 Partnership</div>
-      <h1>Welcome,<br><em>Gotham Tech.</em></h1>
-      <p>This spring, we built a school-owned DEEDS instructional model together, grounded in the needs, strengths, realities, and aspirations of your classrooms, your teachers, and your students. Now we're putting it into practice: three Design Team teachers pilot DEEDS this year, building toward a full school-wide rollout in 2027–28. This hub is your home base for the journey.</p>
-    </div>
-
-    <!-- A Quick Hello -->
-    <div class="content-section">
-      <div class="section-label">From Our Team</div>
-      <h2 class="section-title">A Quick Hello</h2>
-      <p class="section-subtitle">Before we dig in, we wanted to say hi and give you a sense of who we are, what this partnership is about, and why we're excited to do this work with you.</p>
-      <div style="position:relative;width:100%;padding-top:56.25%;border-radius:16px;overflow:hidden;margin-top:24px;background:#0f1c2e;"><iframe src="https://www.youtube.com/embed/mVvufpIwflI" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy"></iframe></div>
-    </div>
-
-    <!-- How We Work -->
-    <div class="content-section">
-      <div class="section-label">How We Work</div>
-      <h2 class="section-title">What to Expect From Us</h2>
-      <p class="section-subtitle">This isn't a consulting engagement where we hand you a binder and wish you luck.</p>
-      <div class="values-grid">
-        <div class="value-card">
-          <div class="icon-circle">🤝</div>
-          <h3>We Build With You</h3>
-          <p>Your teachers and leaders shape every decision. We bring frameworks, facilitation, and broad experience implementing DEEDS in a range of settings. You bring the context and deep expertise on your school and community context.</p>
-        </div>
-        <div class="value-card">
-          <div class="icon-circle">🔍</div>
-          <h3>Evidence First</h3>
-          <p>No guessing. Every design choice starts with what we actually see and hear in classrooms, surveys, and conversations, combined with what research tells us about the science of learning and development.</p>
-        </div>
-        <div class="value-card">
-          <div class="icon-circle">📝</div>
-          <h3>Drafts Before Finals</h3>
-          <p>You'll see our work early and often. We build in feedback loops at every stage so that there are no surprises.</p>
-        </div>
-        <div class="value-card">
-          <div class="icon-circle">🏆</div>
-          <h3>It's Yours</h3>
-          <p>Everything we create is meant to help the Gotham Tech team be sustainable over time — building internal capacity, shared expectations, and systems that strengthen the work year over year.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Five Phases -->
-    <div class="content-section">
-      <div class="section-label">The Journey Ahead</div>
-      <h2 class="section-title">Five Phases, One Goal</h2>
-      <p class="section-subtitle">By June 2027, Gotham Tech will have a complete, school-owned system for challenge-based learning, piloted in three classrooms and ready to scale. Here's how we get there.</p>
-      <div class="phases-row" style="grid-template-columns:repeat(5,1fr);">
-        <div class="phase-card" onclick="showPage('executive')">
-          <div class="num inactive">1</div>
-          <div class="month">Spring '26</div>
-          <div class="phase-name">Build the Shared Vision &amp; Design the Model</div>
-          <span class="arrow">→</span>
-        </div>
-        <div class="phase-card current" onclick="showPage('executive')">
-          <span class="we-are-here">We Are Here</span>
-          <div class="num active">2</div>
-          <div class="month">Summer '26</div>
-          <div class="phase-name">Design the Year &amp; Build the First Modules</div>
-          <span class="arrow">→</span>
-        </div>
-        <div class="phase-card" onclick="showPage('executive')">
-          <div class="num inactive">3</div>
-          <div class="month">Fall '26</div>
-          <div class="phase-name">Launch School-Wide PD &amp; Coach Implementation</div>
-          <span class="arrow">→</span>
-        </div>
-        <div class="phase-card" onclick="showPage('executive')">
-          <div class="num inactive">4</div>
-          <div class="month">Winter '27</div>
-          <div class="phase-name">Support Implementation &amp; Refine Materials</div>
-          <span class="arrow">→</span>
-        </div>
-        <div class="phase-card" onclick="showPage('executive')">
-          <div class="num inactive">5</div>
-          <div class="month">Spring '27</div>
-          <div class="phase-name">Finalize the Model &amp; Plan the Rollout</div>
-          <span class="arrow">→</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ══════════════════════════════════
+<div class="page active" id="welcome"><header class="hero-dark"><div class="badge">2026–27 partnership · December 2026</div><h1>From design to <em>implementation.</em></h1><p>Strengthening instruction across Gotham Tech while preparing for schoolwide DEEDS implementation in 2027–28.</p></header><section class="content-section"><div class="section-label">Our work</div><h2 class="section-title">Three priorities for the year</h2><div class="values-grid"><article class="value-card"><h3>Core Instructional Protocols</h3><p>Strengthen collaborative engagement with rigorous texts, problems and ideas.</p><a class="hub-link" href="#implementation">Implementation priorities →</a></article><article class="value-card"><h3>Lesson Design &amp; Facilitation</h3><p>Build coherent, rigorous and accessible learning through SDC-led cycles.</p><a class="hub-link" href="#implementation">Learning cycles →</a></article><article class="value-card"><h3>DEEDS Implementation &amp; Scale-Up</h3><p>Learn from pilot classrooms and prepare an expanded cohort for fall 2027.</p><a class="hub-link" href="#phase3">Pilots &amp; expansion →</a></article></div></section><section class="content-section"><div class="section-label"></div><h2 class="section-title">Coming up</h2><div class="table-wrap"><table><thead><tr><th>Proposed date</th><th>Focus</th></tr></thead><tbody><tr><td>Jan 13</td><td>SDC + Design Team alignment</td></tr><tr><td>Jan 26</td><td>Whole-staff vision, evidence and cohort recruitment</td></tr><tr><td>Feb 1</td><td>SDC Cycle 3 launch</td></tr><tr><td>Feb 8</td><td>Departmental formative assessment planning</td></tr></tbody></table></div><a class="hub-link" href="#phase4">Spring PL calendar →</a></section><section class="content-section"><div class="section-label"></div><h2 class="section-title">Quick access</h2><div class="quick-links"><a class="hub-link" href="https://sites.google.com/schools.nyc.gov/gothamtechhighschool/home" rel="noopener noreferrer" target="_blank">Playbook ↗</a><a class="hub-link" href="https://docs.google.com/spreadsheets/d/1K6kaViBBgZZ3hruZNk-5EGdKQGNtY0LjUrg-1QFI5ZA/edit" rel="noopener noreferrer" target="_blank">Evidence plan ↗</a><a class="hub-link" href="https://docs.google.com/document/d/1N9cPZIH3MQ1HGOYwOabmClOXCZOAbase0q8Yzl3GWVw/edit" rel="noopener noreferrer" target="_blank">Spring PL plan ↗</a><a class="hub-link" href="https://docs.google.com/document/d/1UlQu0FEmQjaTd1WAYMhyggaSzvOxNA0cewnZL5l8aq4/edit" rel="noopener noreferrer" target="_blank">Weekly meetings ↗</a><a class="hub-link" href="https://drive.google.com/drive/folders/0AO9mkGAsxe-6Uk9PVA" rel="noopener noreferrer" target="_blank">Shared Drive ↗</a></div></section></div>
+<!-- ══════════════════════════════════
        OUR TEAM PAGE
        ══════════════════════════════════ -->
-  <div id="team" class="page">
-    <!-- Gotham Tech Team -->
-    <div class="team-hero">
-      <div class="section-label">Your Team</div>
-      <h1>The People Behind<br><em>the Work</em></h1>
-      <p>Our shared team is made up of the leaders at Gotham Tech and the Transcend partners, working together to drive the work forward.</p>
-    </div>
-
-    <div class="content-section">
-      <div class="section-label">Gotham Tech</div>
-      <h2 class="section-title" style="margin-bottom:24px;">School Leadership</h2>
-      <div class="team-grid" style="padding:0; grid-template-columns: repeat(2, 1fr);">
-        <div class="team-card" style="grid-column: 1 / -1; max-width: 380px;">
-          <div class="color-bar" style="background:#8b5cf6;"></div>
-          <div class="avatar" style="background:#4c1d95;">L</div>
-          <div class="name">Luis Familia</div>
-          <div class="role" style="color:#7c3aed;">Principal</div>
-          <p class="desc">The driving force behind Gotham Tech's commitment to challenge-based learning. Luis sets the vision, clears the path for this work, and ensures it connects to the school's broader goals.</p>
-          <div class="team-contact">
-            <a href="mailto:LFamilia@schools.nyc.gov">&#9993; LFamilia@schools.nyc.gov</a>
-          </div>
-        </div>
-        <div class="team-card">
-          <div class="color-bar" style="background:#a78bfa;"></div>
-          <div class="avatar" style="background:#5b21b6;">M</div>
-          <div class="name">Margaret Hyams</div>
-          <div class="role" style="color:#7c3aed;">Math, Science &amp; Special Education</div>
-          <p class="desc">Responsible for supporting the Math, Science, and Special Education team.</p>
-          <div class="team-contact">
-            <a href="mailto:MHyams@schools.nyc.gov">&#9993; MHyams@schools.nyc.gov</a>
-          </div>
-        </div>
-        <div class="team-card">
-          <div class="color-bar" style="background:#a78bfa;"></div>
-          <div class="avatar" style="background:#5b21b6;">K</div>
-          <div class="name">Kimberly Castrillon</div>
-          <div class="role" style="color:#7c3aed;">ENL, Social Studies &amp; ELA</div>
-          <p class="desc">Responsible for ENL and supporting the Social Studies and ELA teams.</p>
-          <div class="team-contact">
-            <a href="mailto:KCastrillon@schools.nyc.gov">&#9993; KCastrillon@schools.nyc.gov</a>
-          </div>
-        </div>
-        <div class="team-card">
-          <div class="color-bar" style="background:#a78bfa;"></div>
-          <div class="avatar" style="background:#5b21b6;">J</div>
-          <div class="name">James Felder-Salvador</div>
-          <div class="role" style="color:#7c3aed;">Work-Based Learning</div>
-          <p class="desc">Responsible for Work-based Learning and the Collaborative Class.</p>
-          <div class="team-contact">
-            <a href="mailto:JFelder2@schools.nyc.gov">&#9993; JFelder2@schools.nyc.gov</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-        <!-- Transcend Team -->
-    <div class="content-section">
-      <div class="section-label">Transcend</div>
-      <h2 class="section-title" style="margin-bottom:24px;">Your Partnership Team</h2>
-      <div class="team-grid" style="padding:0;">
-        <div class="team-card">
-          <div class="color-bar teal-bar"></div>
-          <div class="avatar" style="background:#2d3748;">S</div>
-          <div class="name">Sarah</div>
-          <div class="role teal-text">Project + Curriculum Lead</div>
-          <ul class="team-bullets">
-            <li>DEEDS Playbook &amp; scope/sequence</li>
-            <li>All instructional materials</li>
-            <li>Working sessions &amp; design days</li>
-            <li>Drafts grounded in teacher needs</li>
-          </ul>
-          <div class="team-contact">
-            <a href="mailto:sarah.field@transcendeducation.org">✉ sarah.field@transcendeducation.org</a>
-            <span>📱 646-271-6498</span>
-            <a href="https://calendar.app.google/RMsn4wvTGNZLQdPd7" target="_blank">📅 Schedule a meeting ↗</a>
-          </div>
-        </div>
-        <div class="team-card">
-          <div class="color-bar coral-bar"></div>
-          <div class="avatar" style="background:#f87171;">J</div>
-          <div class="name">Jeremy</div>
-          <div class="role coral-text">Facilitation Lead + Storyteller</div>
-          <ul class="team-bullets">
-            <li>Working sessions &amp; design days</li>
-            <li>Teacher voice at center</li>
-            <li>Feedback conversations</li>
-            <li>Data collection, analysis, sharing</li>
-          </ul>
-          <div class="team-contact">
-            <a href="mailto:jeremy@transcendeducation.org">✉ jeremy@transcendeducation.org</a>
-          </div>
-        </div>
-        <div class="team-card">
-          <div class="color-bar gold-bar"></div>
-          <div class="avatar" style="background:#fbbf24;">J</div>
-          <div class="name">Jenn</div>
-          <div class="role gold-text">Leadership Support</div>
-          <ul class="team-bullets">
-            <li>Communication strategy</li>
-            <li>Coaching structures</li>
-            <li>Conditions for the work to land</li>
-          </ul>
-          <div class="team-contact">
-            <a href="mailto:jenn@transcendeducation.org">✉ jenn@transcendeducation.org</a>
-            <span>📱 516-491-6677</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Design Team -->
-    <div class="content-section">
-      <div class="section-label">Design Team</div>
-      <h2 class="section-title" style="margin-bottom:8px;">The Co-Design Team</h2>
-      <p class="section-subtitle" style="margin-bottom:28px;">These nine people are working together across the spring to shape the Gotham Tech instructional model — school leadership, teacher leads, and two student voices.</p>
-
-      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
-
-        <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 22px;border-left:4px solid var(--purple);">
-          <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--purple);margin-bottom:10px;">Leadership</div>
-          <div style="display:flex;flex-direction:column;gap:10px;">
-            <div><div style="font-size:15px;font-weight:600;color:var(--text);">Luis Familia</div><div style="font-size:12px;color:var(--text-soft);">Principal</div></div>
-            <div><div style="font-size:15px;font-weight:600;color:var(--text);">Kimberly Castrillon</div><div style="font-size:12px;color:var(--text-soft);">Assistant Principal, ENL/SS/ELA</div></div>
-            <div><div style="font-size:15px;font-weight:600;color:var(--text);">Margaret Hyams</div><div style="font-size:12px;color:var(--text-soft);">Assistant Principal, Math/Science/SpEd</div></div>
-            <div><div style="font-size:15px;font-weight:600;color:var(--text);">James Felder-Salvador</div><div style="font-size:12px;color:var(--text-soft);">WBL/CTE Coordinator</div></div>
-          </div>
-        </div>
-
-        <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 22px;border-left:4px solid var(--teal-dim);">
-          <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--teal-dim);margin-bottom:10px;">Teacher Leads</div>
-          <div style="display:flex;flex-direction:column;gap:10px;">
-            <div><div style="font-size:15px;font-weight:600;color:var(--text);">Jessica Juhrend</div><div style="font-size:12px;color:var(--text-soft);">ELA Teacher Lead</div></div>
-            <div><div style="font-size:15px;font-weight:600;color:var(--text);">Caitlin Lynch</div><div style="font-size:12px;color:var(--text-soft);">History Teacher Lead</div></div>
-            <div><div style="font-size:15px;font-weight:600;color:var(--text);">Fatma Ayoub</div><div style="font-size:12px;color:var(--text-soft);">STEM Teacher Lead</div></div>
-          </div>
-        </div>
-
-        <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 22px;border-left:4px solid var(--gold);">
-          <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);margin-bottom:10px;">Student Voice</div>
-          <div style="display:flex;flex-direction:column;gap:10px;">
-            <div><div style="font-size:15px;font-weight:600;color:var(--text);">Bradley</div><div style="font-size:12px;color:var(--text-soft);">10th Grade</div></div>
-            <div><div style="font-size:15px;font-weight:600;color:var(--text);">Juan</div><div style="font-size:12px;color:var(--text-soft);">10th Grade</div></div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-  </div>
-
-  <!-- ══════════════════════════════════
+<div class="page" id="team"><header class="hero-dark"><div class="badge">School ownership</div><h1>Partnership <em>workspace</em></h1><p>Working structures, meeting materials and strategic decisions.</p></header><section class="content-section"><div class="section-label"></div><h2 class="section-title">Working structures</h2><div class="values-grid"><article class="value-card"><h3>School leadership</h3><p>Set vision, expectations and implementation conditions; approve rollout decisions.</p></article><article class="value-card"><h3>Staff Development Committee (SDC)</h3><p>Lead departmental learning cycles, calibrate evidence and refine shared practices.</p></article><article class="value-card"><h3>Design Team</h3><p>Learn from pilots, refine the model and build internal DEEDS expertise.</p></article><article class="value-card"><h3>Transcend</h3><p>Facilitation, coaching, instructional design and evidence synthesis.</p></article><article class="value-card"><h3>Pilot and spring cohort teachers</h3><p>Design, implement and refine modules; identify support needs.</p></article><article class="value-card"><h3>Community partners</h3><p>Contribute expertise, authentic audiences and feedback where applicable.</p></article></div></section><section class="content-section"><div class="section-label"></div><h2 class="section-title">Working documents</h2><div class="quick-links"><a class="hub-link" href="https://docs.google.com/document/d/1UlQu0FEmQjaTd1WAYMhyggaSzvOxNA0cewnZL5l8aq4/edit" rel="noopener noreferrer" target="_blank">Weekly meetings ↗</a><a class="hub-link" href="https://docs.google.com/spreadsheets/d/1K6kaViBBgZZ3hruZNk-5EGdKQGNtY0LjUrg-1QFI5ZA/edit" rel="noopener noreferrer" target="_blank">Evidence plan ↗</a><a class="hub-link" href="https://docs.google.com/document/d/1N9cPZIH3MQ1HGOYwOabmClOXCZOAbase0q8Yzl3GWVw/edit" rel="noopener noreferrer" target="_blank">Spring PL plan ↗</a><a class="hub-link" href="https://drive.google.com/drive/folders/0AO9mkGAsxe-6Uk9PVA" rel="noopener noreferrer" target="_blank">Shared Drive ↗</a><a class="hub-link" href="https://drive.google.com/drive/folders/1xCJjiNFiyw5b7oi3IBdJrC_RXoo0wLP_" rel="noopener noreferrer" target="_blank">Design Team materials ↗</a></div><p class="note">Access is governed by the linked services. Keep individual feedback, identifiable scholar work and internal survey results in authorized workspaces.</p></section><section class="content-section"><div class="section-label"></div><h2 class="section-title">Decisions to confirm</h2><div class="table-wrap"><table><thead><tr><th>Topic</th><th>Open question</th></tr></thead><tbody><tr><td>Cohort launch</td><td>January experience or March launch?</td></tr><tr><td>Step-backs</td><td>Confirm January, March and May cadence.</td></tr><tr><td>Math CPS</td><td>Agree on implementation goal after demonstration and feedback.</td></tr><tr><td>Evidence</td><td>Confirm observation schedule, owners and calibrated look-fors.</td></tr><tr><td>Fall rollout</td><td>Confirm expectations and differentiated support.</td></tr></tbody></table></div></section></div>
+<!-- ══════════════════════════════════
        EXECUTIVE SUMMARY
        ══════════════════════════════════ -->
-  <div id="executive" class="page">
-    <div class="hero-dark">
-      <a class="back-link" onclick="showPage('welcome')" style="color:rgba(255,255,255,0.5);">← Back to Hub</a>
-      <div class="section-label">Roadmap</div>
-      <h1>The Big Picture</h1>
-      <p>An overview of the full DEEDS journey — from the spring co-design work through the 2026–27 pilot and into the 2027–28 school-wide rollout.</p>
-    </div>
-
-
-
-    <!-- The DEEDS Roll Out -->
-    <div class="content-section">
-      <div class="section-label">Design Team</div>
-      <h2 class="section-title" style="margin-bottom:8px;">The DEEDS Roll Out</h2>
-      <p class="section-subtitle" style="margin-bottom:28px;max-width:700px;">In Spring 2026, we worked together to design the initial model. Starting June 2026, Gotham Tech and Transcend put it into practice: three Design Team teachers pilot DEEDS in their classrooms, generate evidence, and prepare the school for a full rollout in 2027–28.</p>
-
-      <div class="flow-chart">
-        <div class="flow-track">
-          <div class="flow-node flow-milestone" style="--flow-color:#8b5cf6;">
-            <div class="flow-icon">1</div>
-            <div class="flow-content">
-              <div class="flow-label">Phase 1 · Spring 2026 · Complete</div>
-              <div class="flow-title">Build the Shared Vision &amp; Design the Model</div>
-              <div class="flow-desc">We got to know Gotham Tech, built the Current State Blueprint, and named the Design Team. Together we co-designed the DEEDS instructional model, mapped it into a year-long scope and sequence, and built the professional learning plan to bring it to the full staff.</div>
-            </div>
-          </div>
-          <div class="flow-connector"></div>
-
-          <div class="flow-node flow-milestone" style="--flow-color:var(--teal);">
-            <div class="flow-icon">2</div>
-            <div class="flow-content">
-              <div class="flow-label">Phase 2 · Summer · Jun–Aug 2026</div>
-              <div class="flow-title">Design the Year &amp; Build the First Modules</div>
-              <div class="flow-desc">Co-design the Fall PD scope and sequence, run a 4-hour PD session, and build Semester 1 modules for the three pilot classrooms.</div>
-            </div>
-          </div>
-          <div class="flow-connector"></div>
-
-          <div class="flow-node flow-milestone" style="--flow-color:var(--navy-mid);">
-            <div class="flow-icon">3</div>
-            <div class="flow-content">
-              <div class="flow-label">Phase 3 · Fall · Sep–Dec 2026</div>
-              <div class="flow-title">Launch School-Wide PD &amp; Coach Implementation</div>
-              <div class="flow-desc">Launch monthly full-school PD on lesson design and protocols. Coach the three pilot teachers weekly, observe classrooms, and build Semester 2 modules through gradual release. Administer the Leaps and Staff Conditions surveys to set the baseline, and determine the Spring PD scope and sequence.</div>
-            </div>
-          </div>
-          <div class="flow-connector"></div>
-
-          <div class="flow-node flow-milestone" style="--flow-color:#5BC8D8;">
-            <div class="flow-icon">4</div>
-            <div class="flow-content">
-              <div class="flow-label">Phase 4 · Winter · Jan–Mar 2027</div>
-              <div class="flow-title">Support Implementation, Step-Backs &amp; Refine Materials</div>
-              <div class="flow-desc">Continue monthly PD and weekly coaching. Support teachers through Semester 2, run step-backs in January and March, and revise materials based on classroom evidence.</div>
-            </div>
-          </div>
-          <div class="flow-connector"></div>
-
-          <div class="flow-node flow-milestone" style="--flow-color:var(--coral);">
-            <div class="flow-icon">5</div>
-            <div class="flow-content">
-              <div class="flow-label">Phase 5 · Spring · Apr–Jun 2027</div>
-              <div class="flow-title">Finalize the Model &amp; Plan the Rollout</div>
-              <div class="flow-desc">Finalize the DEEDS Playbook, re-administer the Leaps and Staff Conditions surveys, and build the 2027–28 school-wide rollout plan. Begin light-touch expansion to non-pilot teachers where readiness allows.</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Two-Year Vision -->
-    <div class="content-section">
-      <div class="outcomes-box">
-        <h2>The Two-Year Vision</h2>
-        <div class="outcomes-grid">
-          <div class="outcome-item">
-            <div class="outcome-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <p><strong>2026–27 · Pilot —</strong> Three Design Team teachers implement DEEDS. Transcend collects evidence and refines the model. All teachers adopt shared lesson structure and core protocols.</p>
-          </div>
-          <div class="outcome-item">
-            <div class="outcome-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <p><strong>2027–28 · School-Wide Rollout —</strong> Every teacher at Gotham Tech uses DEEDS as the shared instructional architecture.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ══════════════════════════════════
+<div class="page" id="executive"><header class="hero-dark"><div class="badge">Partnership strategy</div><h1>Vision &amp; <em>roadmap</em></h1><p>A shared instructional foundation supports increasingly independent readers, thinkers and problem-solvers.</p></header><section class="content-section"><div class="section-label"></div><h2 class="section-title">How the work fits together</h2><div class="values-grid"><article class="value-card"><h3>Shared instructional foundation</h3><p>Explicit and differentiated instruction, gradual release, disciplinary literacy, investigative vocabulary and responsive use of evidence.</p></article><article class="value-card"><h3>DEEDS instructional architecture</h3><p>Coherent learning journeys connect disciplinary knowledge and skills to meaningful application. Standard units and community challenges can both draw on the architecture.</p></article><article class="value-card"><h3>School-owned capacity</h3><p>SDC learning cycles strengthen everyday practice; the Design Team and pilots test and refine the model.</p></article><article class="value-card"><h3>Scholar independence</h3><p>Look for independent comprehension, evidence-based reasoning and transfer to unfamiliar tasks.</p></article></div><a class="hub-link" href="https://docs.google.com/document/d/1tTV55QBDRTl5S0PCHLsKSJMmzPZ_C-Uw5I9QO-GignE/edit" rel="noopener noreferrer" target="_blank">Instructional Focus Map ↗</a><a class="hub-link" href="https://sites.google.com/schools.nyc.gov/gothamtechhighschool/home" rel="noopener noreferrer" target="_blank">Playbook ↗</a></section><section class="content-section"><div class="section-label"></div><h2 class="section-title">Roadmap through fall 2027</h2><div class="table-wrap"><table><thead><tr><th>Period</th><th>Milestone</th></tr></thead><tbody><tr><td>Spring 2026</td><td>Understand current state and co-design the model</td></tr><tr><td>Summer 2026</td><td>Build shared tools and initial pilot modules</td></tr><tr><td>Fall 2026 · Current</td><td>Launch schoolwide PL and pilot implementation</td></tr><tr><td>Jan–Mar 2027 · Phase 4</td><td>Support implementation, step-backs, refinement and cohort launch</td></tr><tr><td>Apr–Jun 2027 · Phase 5</td><td>Finalize model and materials, synthesize evidence and plan rollout</td></tr><tr><td>Summer 2027</td><td>Prepare training and implementation supports</td></tr><tr><td>2027–28</td><td>Schoolwide DEEDS architecture; detailed expectations subject to leadership approval</td></tr></tbody></table></div></section></div>
+<!-- ══════════════════════════════════
        PHASE 1
        ══════════════════════════════════ -->
-  <div id="phase1" class="page">
-    <div class="hero-light">
-      <a class="back-link" onclick="showPage('welcome')">← Back to Hub</a>
-      <div class="phase-badge">
-        <div class="phase-num">1</div>
-        <div class="phase-label">Phase One</div>
-      </div>
-      <h1>Understand the Current State</h1>
-      <p>Before we design anything, we need to see things clearly together — what's already working, where things are inconsistent, and who should help shape what comes next.</p>
-      <div class="date-tag">March 3 – March 30, 2026</div>
-    </div>
 
-    <!-- What We Did -->
-    <div class="content-section">
-      <div class="section-label">What We Did</div>
-      <h2 class="section-title">Building a Shared Picture, Together</h2>
-      <p class="section-subtitle" style="max-width:700px;">Our team spent four weeks getting to know Gotham Tech from the inside. We sat in classrooms during an onsite visit, ran focus groups with teachers and students, and interviewed school leadership. Ninth and tenth graders took the LEAPS survey, giving us a baseline read on the learner experience, and staff completed a companion survey on school culture and conditions. Gotham Tech named the teacher leaders who'd go on to form the Design Team.</p>
-      <p class="section-subtitle" style="max-width:700px;margin-top:16px;">We pulled all of it into the Current State Blueprint, a single evidence-based document naming what's working at Gotham Tech and where practice is inconsistent across classrooms. Leadership used it to set Phase 2 priorities, and the Design Team used it as the starting point for the instructional model built next.</p>
-    </div>
-
-    <!-- Phase 1 At a Glance -->
-
-    <div class="content-section" style="padding-top:32px;padding-bottom:32px;border-top:1px solid var(--border);">
-      <a onclick="showPage('executive')" style="display:inline-flex;align-items:center;gap:10px;color:var(--teal-dim);font-size:15px;font-weight:600;cursor:pointer;text-decoration:none;">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-        View Partnership Roadmap
-      </a>
-    </div>
-
-    <!-- Deliverables -->
-    <div class="content-section">
-      <div class="section-label">Deliverables</div>
-      <h2 class="section-title">Our Deliverables</h2>
-      <p class="section-subtitle">Key deliverables from this phase are linked below.</p>
-      <a href="https://gotham-tech-current-state-blueprint.vercel.app/" target="_blank" class="deliverable-card" style="text-decoration:none;color:inherit;">
-        <div class="deliverable-icon mint">📊</div>
-        <div class="deliverable-info">
-          <h4>Current State Blueprint</h4>
-          <p>What we saw in classrooms, what teachers and students told us, and what it means for Phase 2</p>
-        </div>
-        <span style="color:var(--teal-dim);font-weight:600;font-size:14px;white-space:nowrap;">View →</span>
-      </a>
-      <a href="https://transcendeducation.org/leaps-survey-report/?r_id=recKgAiOf6YWaV66R" target="_blank" class="deliverable-card" style="text-decoration:none;color:inherit;">
-        <div class="deliverable-icon pink">📈</div>
-        <div class="deliverable-info">
-          <h4>LEAPS Baseline Results</h4>
-          <p>Baseline LEAPS survey administered March 2026</p>
-        </div>
-        <span style="color:var(--teal-dim);font-weight:600;font-size:14px;white-space:nowrap;">View →</span>
-      </a>
-      <a href="https://lookerstudio.google.com/u/0/reporting/11fc7788-c089-4c06-bf8c-5860f5911e5b?params=%7B%22id%22:%22a2KQl00000Tp8IzMAJ%22%7D" target="_blank" class="deliverable-card" style="text-decoration:none;color:inherit;">
-        <div class="deliverable-icon lavender">📋</div>
-        <div class="deliverable-info">
-          <h4>Staff Conditions Baseline Results</h4>
-          <p>Baseline conditions survey administered March 2026</p>
-        </div>
-        <span style="color:var(--teal-dim);font-weight:600;font-size:14px;white-space:nowrap;">View →</span>
-      </a>
-      <div class="deliverable-card" style="align-items:flex-start;">
-        <div class="deliverable-icon lavender" style="margin-top:4px;">👥</div>
-        <div class="deliverable-info">
-          <h4>Design Team Roster</h4>
-          <div style="display:flex;flex-direction:column;gap:4px;">
-            <div style="font-size:12px;color:var(--text-mid);">Luis Familia · Principal</div>
-            <div style="font-size:12px;color:var(--text-mid);">Kimberly Castrillon · Assistant Principal</div>
-            <div style="font-size:12px;color:var(--text-mid);">Margaret Hyams · Assistant Principal</div>
-            <div style="font-size:12px;color:var(--text-mid);">James Felder-Salvador · WBL/CTE Coordinator</div>
-            <div style="font-size:12px;color:var(--text-mid);">Jessica Juhrend · ELA Teacher Lead</div>
-            <div style="font-size:12px;color:var(--text-mid);">Caitlin Lynch · History Teacher Lead</div>
-            <div style="font-size:12px;color:var(--text-mid);">Fatma Ayoub · STEM Teacher Lead</div>
-            <div style="font-size:12px;color:var(--text-mid);">Bradley · 10th Grade Student</div>
-            <div style="font-size:12px;color:var(--text-mid);">Juan · 10th Grade Student</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-  <!-- ══════════════════════════════════
+<!-- ══════════════════════════════════
        PHASE 2
        ══════════════════════════════════ -->
-  <div id="phase2" class="page">
-    <div class="hero-light">
-      <a class="back-link" onclick="showPage('welcome')">← Back to Hub</a>
-      <div class="phase-badge">
-        <div class="phase-num">2</div>
-        <div class="phase-label">Phase Two</div>
-      </div>
-      <h1>Instructional Playbook</h1>
-      <p>During this phase, we worked together to develop a shared instructional model for Gotham Tech. Together we defined what strong challenge-based learning looks like and created a draft instructional playbook to help teachers consistently design and implement rigorous, real-world learning experiences.</p>
-      <div class="date-tag">April – July 15, 2026</div>
-    </div>
 
-    <!-- Deliverables -->
-    <div class="content-section">
-      <div class="section-label">Deliverables</div>
-      <h2 class="section-title">Our Deliverables</h2>
-      <p class="section-subtitle">Key deliverables from this phase are linked below.</p>
-      <a href="https://sites.google.com/transcendeducation.org/gotham-tech-high-school/home" target="_blank" class="deliverable-card" style="text-decoration:none;color:inherit;">
-        <div class="deliverable-icon mint">📘</div>
-        <div class="deliverable-info">
-          <h4>Gotham Tech Instructional Playbook</h4>
-          <p>Live as a Google Site. Teachers open it to see what each DEEDS phase looks like in practice, pull ready-to-use protocols like CTA and CPS, and reference planning templates and look-fors when they design or observe a lesson.</p>
-        </div>
-      </a>
-    </div>
-
-    <!-- What We Did -->
-    <div class="content-section">
-      <div class="section-label">What We Did</div>
-      <h2 class="section-title">The Development Process</h2>
-      <p class="section-subtitle" style="max-width:700px;">We engaged in a series of in-person and virtual working sessions that focused on the following:</p>
-      <ul style="margin-top:20px;max-width:700px;padding-left:20px;display:flex;flex-direction:column;gap:12px;font-size:15px;color:var(--text-mid);line-height:1.6;">
-        <li>Articulating a shared vision for the future student experience at Gotham Tech</li>
-        <li>Building the Design Team's understanding of DEEDS as a framework for Challenge Based Learning</li>
-        <li>Creating shared templates and quality criteria for Gotham Tech lessons and unit design</li>
-        <li>Developing and testing core protocols to use across classrooms to strengthen critical thinking, disciplinary literacy, and discussion skills</li>
-        <li>Codifying our work in the Instructional Playbook</li>
-      </ul>
-    </div>
-
-    <!-- Session Resources -->
-    <div class="content-section">
-      <div class="section-label">Session Resources</div>
-      <h2 class="section-title">Design Team Session Resources</h2>
-      <div style="display:flex;flex-direction:column;gap:10px;max-width:500px;margin-top:12px;">
-        <a href="https://canva.link/40uondaqwvl233e" target="_blank" style="color:var(--teal-dim);font-weight:600;font-size:15px;text-decoration:none;">Session 1 ↗</a>
-        <a href="https://www.canva.com/design/DAHIiXuIwk0/yYih1dbXjJ7zL0T-ryJ3_A/edit" target="_blank" style="color:var(--teal-dim);font-weight:600;font-size:15px;text-decoration:none;">Session 2 ↗</a>
-        <a href="https://www.canva.com/design/DAHJj6AldQQ/GP2STySNYvbR0x-_kjl_hg/edit" target="_blank" style="color:var(--teal-dim);font-weight:600;font-size:15px;text-decoration:none;">Session 3 ↗</a>
-      </div>
-    </div>
-
-    <!-- Roadmap link -->
-    <div class="content-section" style="padding-top:32px;padding-bottom:32px;border-top:1px solid var(--border);">
-      <a onclick="showPage('executive')" style="display:inline-flex;align-items:center;gap:10px;color:var(--teal-dim);font-size:15px;font-weight:600;cursor:pointer;text-decoration:none;">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-        View Partnership Roadmap
-      </a>
-    </div>
-
-  </div>
-
-
-  <!-- ══════════════════════════════════
+<!-- ══════════════════════════════════
        PHASE 3
        ══════════════════════════════════ -->
-  <div id="phase3" class="page">
-    <div class="hero-light">
-      <a class="back-link" onclick="showPage('welcome')">← Back to Hub</a>
-      <div class="phase-badge">
-        <div class="phase-num">3</div>
-        <div class="phase-label">Phase Three</div>
-      </div>
-      <h1>Develop the Scope &amp; Sequence</h1>
-      <p>We take the playbook off the page and map it to the year, building challenge-based curriculum overviews grounded in standards and teacher input.</p>
-      <div class="date-tag">April – July 15, 2026 · Parallel Track</div>
-    </div>
-
-    <div class="content-section">
-      <div class="section-label">Who Does What</div>
-      <h2 class="section-title">Our Roles in This Phase</h2>
-      <div class="roles-grid">
-        <div class="role-card transcend-card">
-          <div class="role-card-header transcend-header">
-            <div class="header-logo t-logo">T</div>
-            Transcend Will
-          </div>
-          <div class="role-card-body">
-            <ul>
-              <li>Facilitate standards mapping and challenge ideation sessions</li>
-              <li>Co-develop scope &amp; sequence and learning journeys alongside Design Team teachers</li>
-              <li>Incorporate feedback from students, partners, and leadership and support finalization of curriculum materials</li>
-            </ul>
-          </div>
-        </div>
-        <div class="role-card gotham-card">
-          <div class="role-card-header gotham-header">
-            <div class="header-logo gt-logo">GT</div>
-            Gotham Tech Will
-          </div>
-          <div class="role-card-body">
-            <ul>
-              <li>Share standards and current S&amp;Ss for pilot courses</li>
-              <li>Co-develop challenge concepts, scope &amp; sequence, and learning journeys alongside Transcend</li>
-              <li>Identify community and industry partners to match challenge ideas</li>
-              <li>Gather and share feedback from students and leadership before finalization</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-section">
-      <div class="section-label">How This Works</div>
-      <h2 class="section-title">The Process</h2>
-      <p class="section-subtitle" style="max-width:700px;">Design Team teachers share standards and current scope and sequences with Sarah. From there, teachers and Sarah shape challenge concepts, identify community and industry partners, and build out learning journeys for each module. Leadership reviews drafts before teachers and Sarah finalize them for fall implementation.</p>
-    </div>
-
-    <!-- Deliverables -->
-    <div class="content-section">
-      <div class="section-label">Deliverables</div>
-      <h2 class="section-title">Our Deliverables</h2>
-      <p class="section-subtitle">Scope and sequence documents by course, linked below as they develop.</p>
-      <a href="https://docs.google.com/document/d/1_ab2rgi_7-8CZq06BnKhiazsQbUDzI36brAd6tEQ4aY/edit?tab=t.nfdaph9tcozi" target="_blank" class="deliverable-card" style="text-decoration:none;color:inherit;">
-        <div class="deliverable-icon mint">📄</div>
-        <div class="deliverable-info">
-          <h4>ELA 9 Scope &amp; Sequence</h4>
-          <p>Ms. Juhrend</p>
-        </div>
-        <span class="coming-soon">In Progress</span>
-      </a>
-      <a href="https://docs.google.com/document/d/16SEnjtFG1LrqT1fS2AM4FUDoFe6nERrTKDhuCZkU4Bo/edit?tab=t.nfdaph9tcozi" target="_blank" class="deliverable-card" style="text-decoration:none;color:inherit;">
-        <div class="deliverable-icon pink">📄</div>
-        <div class="deliverable-info">
-          <h4>AP African American Studies Scope &amp; Sequence</h4>
-          <p>Ms. Lynch</p>
-        </div>
-        <span class="coming-soon">In Progress</span>
-      </a>
-      <a href="https://docs.google.com/document/d/1pKMJimkQcGdshre4rtYjEHZtyKLWHueIGmx23NqLdQ8/edit?tab=t.nfdaph9tcozi" target="_blank" class="deliverable-card" style="text-decoration:none;color:inherit;">
-        <div class="deliverable-icon lavender">📄</div>
-        <div class="deliverable-info">
-          <h4>Biotech Scope &amp; Sequence</h4>
-          <p>Ms. Ayoub</p>
-        </div>
-        <span class="coming-soon">In Progress</span>
-      </a>
-    </div>
-
-  </div>
-
-
-  <!-- ══════════════════════════════════
+<div class="page" id="phase3"><header class="hero-dark"><div class="badge">2026–27</div><h1>DEEDS pilots &amp; <em>expansion</em></h1><p>Pilot classrooms inform the model and prepare Gotham Tech for broader implementation.</p></header><section class="content-section"><div class="section-label"></div><h2 class="section-title">Pilot curriculum inventory</h2><div class="values-grid"><article class="value-card"><h3>Biotechnology</h3><p>Current pilot; curriculum development and implementation.</p><a class="hub-link" href="https://docs.google.com/document/d/15PrGs9mhA7Gc9mZfRHFIgvp-Xza62yWUeMuMcOPfd6A/edit" rel="noopener noreferrer" target="_blank">Scope &amp; sequence ↗</a></article><article class="value-card"><h3>ELA 9</h3><p>Incarceration module and AI &amp; Human Connection design. The detailed incarceration plan has evolved toward a policy proposal and poem.</p><a class="hub-link" href="https://docs.google.com/document/d/1_ab2rgi_7-8CZq06BnKhiazsQbUDzI36brAd6tEQ4aY/edit" rel="noopener noreferrer" target="_blank">Scope &amp; sequence ↗</a></article><article class="value-card"><h3>AP African American Studies</h3><p>Pilot curriculum includes community memory and Black resistance traditions.</p><a class="hub-link" href="https://docs.google.com/document/d/16SEnjtFG1LrqT1fS2AM4FUDoFe6nERrTKDhuCZkU4Bo/edit" rel="noopener noreferrer" target="_blank">Scope &amp; sequence ↗</a></article><article class="value-card"><h3>Biology</h3><p>Fourth pilot planned for spring; Rethinking School Lunch.</p><a class="hub-link" href="https://docs.google.com/document/d/1XG9av_3z9duyJSL499ZCQ6yLg2qa8aDwfbl6QWbJl_w/edit" rel="noopener noreferrer" target="_blank">Unit plan ↗</a></article></div><p class="note">Working designs, not approved exemplars. Confirm module dates and implementation status in coaching meetings.</p></section><section class="content-section"><div class="section-label"></div><h2 class="section-title">Spring cohort</h2><div class="table-wrap"><table><thead><tr><th>Proposed timing</th><th>Design milestone</th></tr></thead><tbody><tr><td>January</td><td>Recruitment and vision alignment</td></tr><tr><td>March</td><td>Mini-DEEDS experience, challenge and partners, introduction to Inkwire</td></tr><tr><td>April</td><td>Prototype solution, backward-plan assessments and learning experiences</td></tr><tr><td>May</td><td>Finalize learning journeys and prepare implementation</td></tr></tbody></table></div><p>Proposed cohort: 5–8 teachers across core content and CTE. Confirm launch timing with leadership.</p></section><section class="content-section"><div class="section-label"></div><h2 class="section-title">Fall 2027 readiness</h2><div class="values-grid"><article class="value-card"><h3>Model &amp; evidence</h3><p>Final step-back in May; synthesize pilot evidence and finalize the Playbook.</p></article><article class="value-card"><h3>Modules &amp; support</h3><p>Implementation-ready cohort modules, summer training plan and leadership-approved fall support plan.</p></article></div><p>Open decisions: expectations for community challenges and standard units, planning time, differentiated coaching and Design Team responsibilities.</p><a class="hub-link" href="https://docs.google.com/spreadsheets/d/1K6kaViBBgZZ3hruZNk-5EGdKQGNtY0LjUrg-1QFI5ZA/edit" rel="noopener noreferrer" target="_blank">Evidence plan ↗</a></section></div>
+<!-- ══════════════════════════════════
        PHASE 4
        ══════════════════════════════════ -->
-  <div id="phase4" class="page">
-    <div class="hero-light">
-      <a class="back-link" onclick="showPage('welcome')">← Back to Hub</a>
-      <div class="phase-badge">
-        <div class="phase-num">4</div>
-        <div class="phase-label">Phase Four</div>
-      </div>
-      <h1>Plan for Professional Learning</h1>
-      <p>We design how the Gotham Tech instructional model reaches the full staff, building the sessions, materials, and structures teachers need to bring DEEDS-aligned challenge-based learning into every classroom.</p>
-      <div class="date-tag">June – July 2026</div>
-    </div>
-
-    <div class="content-section">
-      <div class="section-label">How This Works</div>
-      <h2 class="section-title">The Process</h2>
-      <p class="section-subtitle" style="max-width:700px;">The Design Team meets for a planning session to map out professional learning for the year ahead, drawing on what the Playbook and Scope &amp; Sequence work surfaced about where teachers need the most support. Transcend and Gotham Tech leadership iterate on a draft plan together, refining the sequence of sessions and the materials that support them before the fall rollout.</p>
-      <a href="https://docs.google.com/document/d/1vJu2o7FqJ1BBroLludIHbxSprqlH_OfL6xQVtOp7i2M/edit?tab=t.0" target="_blank" style="display:inline-block;margin-top:16px;color:var(--teal-dim);font-weight:600;font-size:15px;text-decoration:none;">Planning Session Agenda ↗</a>
-    </div>
-
-    <!-- Deliverables -->
-    <div class="content-section">
-      <div class="section-label">Deliverables</div>
-      <h2 class="section-title">Our Deliverables</h2>
-      <p class="section-subtitle">Key deliverables from this phase are linked below.</p>
-      <a href="https://docs.google.com/document/d/14iql9DvuriczIXdP-yxNmvLZyC4MjTkXqLv97kr49tk/edit?tab=t.0" target="_blank" class="deliverable-card" style="text-decoration:none;color:inherit;">
-        <div class="deliverable-icon pink">📘</div>
-        <div class="deliverable-info">
-          <h4>Professional Learning Plan</h4>
-          <p>Draft plan for bringing the Gotham Tech instructional model to the full staff</p>
-        </div>
-        <span class="coming-soon">In Progress</span>
-      </a>
-    </div>
-
-  </div>
-
-
-  <!-- ══════════════════════════════════
+<div class="page" id="phase4"><header class="hero-dark"><div class="badge">January–June 2027 · proposed</div><h1>Professional <em>learning</em></h1><p>A cumulative sequence of learning, classroom application and evidence review.</p></header><section class="content-section"><div class="section-label"></div><h2 class="section-title">Spring sequence</h2><div class="table-wrap"><table><thead><tr><th>Date</th><th>Audience</th><th>Focus</th></tr></thead><tbody><tr><td>Jan 13</td><td>SDC + Design Team</td><td>Vision, spring priorities and Cycle 3 readiness</td></tr><tr><td>Jan 26</td><td>Whole staff</td><td>LEAPS, Conditions and intervisitation evidence; recruitment</td></tr><tr><td>Feb 1</td><td>SDC (remote)</td><td>Cycle 3: questioning and formative assessment</td></tr><tr><td>Feb 8</td><td>Departments</td><td>Formative assessment planning</td></tr><tr><td>March · TBD</td><td>Whole staff</td><td>Protocol selection and rigor</td></tr><tr><td>March · TBD</td><td>SDC</td><td>Review Cycle 3 evidence</td></tr><tr><td>March · TBD</td><td>DEEDS cohort</td><td>Design session 1</td></tr><tr><td>April · TBD</td><td>SDC / departments</td><td>Cycle 4: grouping and scaffolds</td></tr><tr><td>April · TBD</td><td>Whole staff</td><td>Analyze protocol implementation evidence</td></tr><tr><td>April · TBD</td><td>DEEDS cohort</td><td>Design session 2</td></tr><tr><td>May · TBD</td><td>DEEDS cohort</td><td>Design session 3</td></tr><tr><td>May–June · TBD</td><td>Design Team / leadership</td><td>Final step-back and rollout planning</td></tr></tbody></table></div><a class="hub-link" href="https://docs.google.com/document/d/1N9cPZIH3MQ1HGOYwOabmClOXCZOAbase0q8Yzl3GWVw/edit" rel="noopener noreferrer" target="_blank">Spring PL plan ↗</a></section><section class="content-section"><div class="section-label"></div><h2 class="section-title">Fall materials</h2><div class="values-grid"><article class="value-card"><h3>SDC learning cycles</h3><p>Cycle 1 and 2 materials and student work analysis.</p><a class="hub-link" href="https://drive.google.com/drive/folders/1rlWxGkH3QPA5a7hXA9d-a55Q4--CX6MF" rel="noopener noreferrer" target="_blank">SDC folder ↗</a></article><article class="value-card"><h3>Whole-staff PL</h3><p>Back-to-school, September and October materials.</p><a class="hub-link" href="https://drive.google.com/drive/folders/1xZzAMGEYSXcTCuHdUCTT43bLEdqSdNcz" rel="noopener noreferrer" target="_blank">All staff PL ↗</a></article></div><a class="hub-link" href="https://drive.google.com/drive/folders/1dyUXaj4HVRP7tf-LUFYiqCG1CbhaSS9h" rel="noopener noreferrer" target="_blank">PL materials ↗</a></section></div>
+<!-- ══════════════════════════════════
        IMPLEMENTATION PLAN
        ══════════════════════════════════ -->
-  <div id="implementation" class="page">
-    <div class="hero-dark">
-      <a class="back-link" onclick="showPage('welcome')" style="color:rgba(255,255,255,0.5);">← Back to Hub</a>
-      <div class="section-label">Looking Ahead</div>
-      <h1>Implementation<br><em>Plan</em></h1>
-      <p>How Gotham Tech grows DEEDS from a Design Team pilot into a whole-school instructional model over the next three years.</p>
-    </div>
-
-    <!-- Multi-Year Roadmap -->
-    <div class="content-section" style="background:#fff;">
-      <div class="section-label">Bringing the Vision to Life</div>
-      <h2 class="section-title">Multi-Year Implementation Plan</h2>
-      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px;">
-        <div style="border:1px solid var(--border);border-radius:14px;overflow:hidden;">
-          <div style="padding:18px 20px;background:linear-gradient(160deg,#1a2e44,var(--navy));">
-            <div style="font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--teal);">2025–26</div>
-            <div style="font-size:17px;font-weight:700;color:#fff;margin-top:4px;">Design</div>
-          </div>
-          <div style="padding:20px;background:var(--cream-warm);">
-            <ul style="padding-left:16px;display:flex;flex-direction:column;gap:10px;font-size:13px;color:var(--text-mid);line-height:1.5;">
-              <li>Build a shared vision</li>
-              <li>Learn about DEEDS as a Design Team</li>
-              <li>Create common protocols and structures</li>
-              <li>Plan pilot units</li>
-              <li>Develop the playbook</li>
-            </ul>
-          </div>
-        </div>
-        <div style="border:1px solid var(--border);border-radius:14px;overflow:hidden;">
-          <div style="padding:18px 20px;background:linear-gradient(160deg,#0d2e22,#0a3d2e);">
-            <div style="font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--teal);">2026–27</div>
-            <div style="font-size:17px;font-weight:700;color:#fff;margin-top:4px;">Pilot &amp; Refine</div>
-          </div>
-          <div style="padding:20px;background:var(--cream-warm);">
-            <ul style="padding-left:16px;display:flex;flex-direction:column;gap:10px;font-size:13px;color:var(--text-mid);line-height:1.5;">
-              <li>Build teacher expertise through R&amp;D cycles</li>
-              <li>Learn what works at Gotham Tech</li>
-              <li>Refine tools, coaching, assessments, and supports</li>
-              <li>Pilot DEEDS on a small scale</li>
-            </ul>
-          </div>
-        </div>
-        <div style="border:1px solid var(--border);border-radius:14px;overflow:hidden;">
-          <div style="padding:18px 20px;background:linear-gradient(160deg,#2d1a3e,#1e1030);">
-            <div style="font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--purple);">2027–28</div>
-            <div style="font-size:17px;font-weight:700;color:#fff;margin-top:4px;">Scale</div>
-          </div>
-          <div style="padding:20px;background:var(--cream-warm);">
-            <ul style="padding-left:16px;display:flex;flex-direction:column;gap:10px;font-size:13px;color:var(--text-mid);line-height:1.5;">
-              <li>Whole-school DEEDS implementation</li>
-              <li>Every classroom using a coherent instructional model</li>
-              <li>Sustain and continuously improve</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-
-  <!-- ══════════════════════════════════
+<div class="page" id="implementation"><header class="hero-dark"><div class="badge">Spring 2027 planning</div><h1>Implementation &amp; <em>evidence</em></h1><p>Track the three workstreams and use evidence to guide decisions. Targets below are proposed, not measured results.</p></header><section class="content-section"><div class="section-label"></div><h2 class="section-title">Core Instructional Protocols</h2><div class="values-grid"><article class="value-card"><h3>Current focus</h3><p>Strengthen CTA and Collaborative Reading; clarify math CPS expectations following demonstration and feedback.</p></article><article class="value-card"><h3>Proposed targets</h3><p>March: 80% of Humanities and Science teachers use CR or CTA weekly. June: 90% regularly use an appropriate protocol; 80% of observed implementations show purposeful collaboration and rigorous thinking.</p></article></div><p>Evidence: plans, scholar work and protocol-specific observation look-fors. Math targets and observation cadence remain open.</p><a class="hub-link" href="https://sites.google.com/schools.nyc.gov/gothamtechhighschool/home" rel="noopener noreferrer" target="_blank">Playbook ↗</a></section><section class="content-section"><div class="section-label"></div><h2 class="section-title">Lesson Design &amp; Facilitation</h2><div class="table-wrap"><table><thead><tr><th>Cycle</th><th>Focus</th><th>Proposed outcome</th></tr></thead><tbody><tr><td>1</td><td>Aim, student work &amp; CFS</td><td>Fall foundation</td></tr><tr><td>2</td><td>Coherent lesson flow</td><td>80% can plan coherent flow by January (Danielson 1e)</td></tr><tr><td>3</td><td>Questioning &amp; formative assessment</td><td>80% can plan and implement techniques by March (3b/3d)</td></tr><tr><td>4</td><td>Strategic grouping &amp; scaffolds</td><td>June: 80% observed lessons show cumulative practices; 75% rigorous, appropriately scaffolded learning</td></tr></tbody></table></div><p>Evidence: lesson plans, scholar work and cumulative intervisitations. SDC calibrates look-fors.</p></section><section class="content-section"><div class="section-label"></div><h2 class="section-title">DEEDS Implementation &amp; Scale-Up</h2><div class="values-grid"><article class="value-card"><h3>March</h3><p>Four pilot teachers have implemented or are implementing their first module; conduct a pilot step-back and launch a proposed cohort of 5–8.</p></article><article class="value-card"><h3>June</h3><p>Spring cohort develops implementation-ready modules; leadership and Design Team finalize fall implementation and support plan.</p></article></div><a class="hub-link" href="#phase3">Pilot and cohort overview →</a></section><section class="content-section"><div class="section-label"></div><h2 class="section-title">Learning from implementation</h2><p>Review teacher planning and practice, scholar work, authentic Do-phase action, Share reflections, LEAPS and Conditions evidence. Compare year-end data with baseline. Record findings and decisions in the working documents; no unverified performance ratings are displayed here.</p><a class="hub-link" href="https://docs.google.com/spreadsheets/d/1K6kaViBBgZZ3hruZNk-5EGdKQGNtY0LjUrg-1QFI5ZA/edit" rel="noopener noreferrer" target="_blank">Evidence plan ↗</a><a class="hub-link" href="https://docs.google.com/document/d/1UlQu0FEmQjaTd1WAYMhyggaSzvOxNA0cewnZL5l8aq4/edit" rel="noopener noreferrer" target="_blank">Weekly meetings ↗</a></section></div>
+<!-- ══════════════════════════════════
        RESOURCE LIBRARY
        ══════════════════════════════════ -->
-  <div id="resources" class="page">
-    <div class="hero-dark">
-      <a class="back-link" onclick="showPage('welcome')" style="color:rgba(255,255,255,0.5);">← Back to Hub</a>
-      <div class="section-label">Resource Library</div>
-      <h1>Deliverables<br><em>&amp; References</em></h1>
-      <p>Everything in one place — phase deliverables, working documents, and the foundational research behind our approach.</p>
-    </div>
-
-    <!-- DELIVERABLES -->
-    <div class="content-section">
-      <div class="section-label">Deliverables</div>
-      <h2 class="section-title" style="margin-bottom:24px;">Phase Deliverables</h2>
-      <div class="resource-list">
-        <a href="https://sites.google.com/transcendeducation.org/gotham-tech-high-school/home" target="_blank" class="resource-card">
-          <div class="resource-icon" style="background:var(--teal-soft); color:var(--teal-dim);">📘</div>
-          <div class="resource-info">
-            <div class="resource-title">Gotham Tech Instructional Playbook</div>
-            <div class="resource-desc">The Phase 2 deliverable — protocols, look-fors, and planning tools for DEEDS-aligned Challenge Based Learning.</div>
-            <div class="resource-meta"><span class="resource-type">Google Sites</span></div>
-          </div>
-          <div class="resource-arrow">→</div>
-        </a>
-        <a href="https://gotham-tech-current-state-blueprint.vercel.app/" target="_blank" class="resource-card">
-          <div class="resource-icon" style="background:var(--teal-soft); color:var(--teal-dim);">📄</div>
-          <div class="resource-info">
-            <div class="resource-title">Current State Blueprint</div>
-            <div class="resource-desc">The Phase 1 deliverable — synthesizing everything we learned about instruction, conditions, and learner experience at Gotham Tech.</div>
-            <div class="resource-meta"><span class="resource-type">Report</span></div>
-          </div>
-          <div class="resource-arrow">→</div>
-        </a>
-        <a href="https://transcendeducation.org/leaps-survey-report/?r_id=recKgAiOf6YWaV66R" target="_blank" class="resource-card">
-          <div class="resource-icon" style="background:var(--teal-soft); color:var(--teal-dim);">📊</div>
-          <div class="resource-info">
-            <div class="resource-title">LEAPS Student Survey Results</div>
-            <div class="resource-desc">Baseline learner experience data across all LEAPS dimensions — how students at Gotham Tech experience their learning environment right now.</div>
-            <div class="resource-meta"><span class="resource-type">Results Dashboard</span></div>
-          </div>
-          <div class="resource-arrow">→</div>
-        </a>
-        <a href="https://lookerstudio.google.com/u/0/reporting/11fc7788-c089-4c06-bf8c-5860f5911e5b?params=%7B%22id%22:%22a2KQl00000Tp8IzMAJ%22%7D" target="_blank" class="resource-card">
-          <div class="resource-icon" style="background:var(--teal-soft); color:var(--teal-dim);">📋</div>
-          <div class="resource-info">
-            <div class="resource-title">Staff Conditions Survey Results</div>
-            <div class="resource-desc">Staff perspectives on Conviction, Clarity, Capacity, Coalition, Culture, and Design — the baseline conditions for this work to succeed.</div>
-            <div class="resource-meta"><span class="resource-type">Looker Studio Dashboard</span></div>
-          </div>
-          <div class="resource-arrow">→</div>
-        </a>
-        <a href="https://docs.google.com/document/d/1_ab2rgi_7-8CZq06BnKhiazsQbUDzI36brAd6tEQ4aY/edit?tab=t.nfdaph9tcozi" target="_blank" class="resource-card">
-          <div class="resource-icon" style="background:var(--pink-soft, #fce7f3); color:#db2777;">📄</div>
-          <div class="resource-info">
-            <div class="resource-title">ELA 9 Scope &amp; Sequence</div>
-            <div class="resource-desc">Ms. Juhrend — Phase 3 deliverable, in progress.</div>
-            <div class="resource-meta"><span class="resource-type">Google Doc</span></div>
-          </div>
-          <span class="coming-soon" style="margin-right:12px;">In Progress</span>
-        </a>
-        <a href="https://docs.google.com/document/d/16SEnjtFG1LrqT1fS2AM4FUDoFe6nERrTKDhuCZkU4Bo/edit?tab=t.nfdaph9tcozi" target="_blank" class="resource-card">
-          <div class="resource-icon" style="background:var(--pink-soft, #fce7f3); color:#db2777;">📄</div>
-          <div class="resource-info">
-            <div class="resource-title">AP African American Studies Scope &amp; Sequence</div>
-            <div class="resource-desc">Ms. Lynch — Phase 3 deliverable, in progress.</div>
-            <div class="resource-meta"><span class="resource-type">Google Doc</span></div>
-          </div>
-          <span class="coming-soon" style="margin-right:12px;">In Progress</span>
-        </a>
-        <a href="https://docs.google.com/document/d/1pKMJimkQcGdshre4rtYjEHZtyKLWHueIGmx23NqLdQ8/edit?tab=t.nfdaph9tcozi" target="_blank" class="resource-card">
-          <div class="resource-icon" style="background:var(--pink-soft, #fce7f3); color:#db2777;">📄</div>
-          <div class="resource-info">
-            <div class="resource-title">Biotech Scope &amp; Sequence</div>
-            <div class="resource-desc">Ms. Ayoub — Phase 3 deliverable, in progress.</div>
-            <div class="resource-meta"><span class="resource-type">Google Doc</span></div>
-          </div>
-          <span class="coming-soon" style="margin-right:12px;">In Progress</span>
-        </a>
-        <a href="https://docs.google.com/document/d/14iql9DvuriczIXdP-yxNmvLZyC4MjTkXqLv97kr49tk/edit?tab=t.0" target="_blank" class="resource-card">
-          <div class="resource-icon" style="background:var(--purple-soft); color:var(--purple);">📘</div>
-          <div class="resource-info">
-            <div class="resource-title">Professional Learning Plan</div>
-            <div class="resource-desc">Phase 4 deliverable — draft plan for bringing the Gotham Tech instructional model to the full staff.</div>
-            <div class="resource-meta"><span class="resource-type">Google Doc</span></div>
-          </div>
-          <span class="coming-soon" style="margin-right:12px;">In Progress</span>
-        </a>
-      </div>
-    </div>
-
-    <!-- FRAMEWORKS -->
-    <div class="content-section" style="background:#fff;">
-      <div class="section-label">Research &amp; Frameworks</div>
-      <h2 class="section-title" style="margin-bottom:24px;">Foundational Resources</h2>
-      <div class="resource-list">
-        <a href="https://transcendeducation.org/designing-for-learning-resources/" target="_blank" class="resource-card">
-          <div class="resource-icon" style="background:var(--teal-soft); color:var(--teal-dim);">🧠</div>
-          <div class="resource-info">
-            <div class="resource-title">Science of Learning and Development</div>
-            <div class="resource-desc">Transcend's resource hub on designing for learning — research, frameworks, and tools grounded in the science of how people learn and develop.</div>
-            <div class="resource-meta"><span class="resource-type">transcendeducation.org</span></div>
-          </div>
-          <div class="resource-arrow">→</div>
-        </a>
-        <a href="#" onclick="event.preventDefault(); document.getElementById('cfi-modal').classList.add('open'); document.body.style.overflow='hidden';" class="resource-card">
-          <div class="resource-icon" style="background:#ede9fe; color:#7c3aed;">🏗️</div>
-          <div class="resource-info">
-            <div class="resource-title">Conditions for Innovation</div>
-            <div class="resource-desc">The five community conditions — Conviction, Clarity, Capacity, Coalition, and Culture — that support effective and sustainable innovation in learning environments.</div>
-            <div class="resource-meta"><span class="resource-type">Framework</span></div>
-          </div>
-          <div class="resource-arrow">→</div>
-        </a>
-        <a href="https://transcendeducation.org/leaps-extraordinary-learning/?gad_source=1&gad_campaignid=20954156116&gbraid=0AAAAADcbunU2aEoqTWN5-BTumNlPjIcPz&gclid=CjwKCAjwspPOBhB9EiwATFbi5Cc7rbtaa1_qRW313LjfdxJa0rbouoTPRWLYfg-5Z6_B0GZQ4SUxqxoCg6sQAvD_BwE" target="_blank" class="resource-card">
-          <div class="resource-icon" style="background:var(--teal-soft); color:var(--teal-dim);">📖</div>
-          <div class="resource-info">
-            <div class="resource-title">LEAPS Toward Extraordinary Learning for All</div>
-            <div class="resource-desc">Transcend's framework for what extraordinary learning environments look like — the foundation for LEAPS survey design and school transformation work.</div>
-            <div class="resource-meta"><span class="resource-type">transcendeducation.org</span></div>
-          </div>
-          <div class="resource-arrow">→</div>
-        </a>
-        <a href="https://drive.google.com/file/d/1jQIjNF9vm6xFaUi45iGU-z3_JdxnLaBJ/view?usp=sharing" target="_blank" class="resource-card">
-          <div class="resource-icon" style="background:var(--teal-soft); color:var(--teal-dim);">🏫</div>
-          <div class="resource-info">
-            <div class="resource-title">Transcend School and System Elements</div>
-            <div class="resource-desc">An overview of the key elements Transcend uses to help schools and systems design for extraordinary, equitable learning.</div>
-            <div class="resource-meta"><span class="resource-type">Google Drive</span></div>
-          </div>
-          <div class="resource-arrow">→</div>
-        </a>
-      </div>
-    </div>
-
-  </div>
-
-
-  <!-- ═══ RESOURCE DROP PAGE ═══ -->
-  <div id="resourcedrop" class="page">
-    <div class="hero-dark">
-      <div class="section-label">Gotham Tech Resource Drop</div>
-      <h1>Share Resources<br><em>with the Team</em></h1>
-      <p>Got something useful? Drop it in the shared folder — templates, examples, reference docs, anything worth sharing. Open to anyone with the link, no sign-in required.</p>
-    </div>
-    <div class="content-section" style="display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:80px;padding-bottom:80px;">
-      <div style="font-size:52px;margin-bottom:24px;">📂</div>
-      <div class="section-label" style="margin-bottom:10px;">Shared Google Drive Folder</div>
-      <h2 class="section-title" style="margin-bottom:14px;">Gotham Tech Resource Drop</h2>
-      <p style="color:var(--text-mid);font-size:15px;max-width:460px;margin-bottom:40px;line-height:1.7;">Click below to open the shared folder. View what's already been shared or drag in your own files to contribute.</p>
-      <a href="https://drive.google.com/drive/folders/1QiUxdS7BHnuiYCnRVaigW2eJipa_p8rx" target="_blank" style="display:inline-flex;align-items:center;gap:12px;background:var(--navy);color:#fff;text-decoration:none;padding:16px 36px;border-radius:12px;font-size:16px;font-weight:600;font-family:'Outfit',sans-serif;">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
-        Open Shared Folder
-      </a>
-      <div style="margin-top:48px;display:flex;gap:32px;flex-wrap:wrap;justify-content:center;">
-        <div style="display:flex;align-items:center;gap:10px;color:var(--text-mid);font-size:14px;">
-          <div style="width:32px;height:32px;border-radius:8px;background:rgba(46,232,197,0.1);display:flex;align-items:center;justify-content:center;">👁️</div>
-          Anyone can view
-        </div>
-        <div style="display:flex;align-items:center;gap:10px;color:var(--text-mid);font-size:14px;">
-          <div style="width:32px;height:32px;border-radius:8px;background:rgba(46,232,197,0.1);display:flex;align-items:center;justify-content:center;">📤</div>
-          Anyone can upload
-        </div>
-        <div style="display:flex;align-items:center;gap:10px;color:var(--text-mid);font-size:14px;">
-          <div style="width:32px;height:32px;border-radius:8px;background:rgba(46,232,197,0.1);display:flex;align-items:center;justify-content:center;">🔗</div>
-          No sign-in required
-        </div>
-      </div>
-    </div>
-  </div>
-
+<div class="page" id="resources"><header class="hero-dark"><div class="badge">Spring–summer 2026</div><h1>Partnership <em>archive</em></h1><p>Historical context and foundational research. Current teacher-facing guidance lives in the Instructional Playbook.</p></header><section class="content-section"><div class="section-label"></div><h2 class="section-title">Partnership history</h2><div class="values-grid"><article class="value-card"><h3>Current state</h3><p>Classroom visits, focus groups, leadership interviews and baseline surveys informed the Current State Blueprint.</p></article><article class="value-card"><h3>Co-design</h3><p>The Design Team developed shared planning tools, protocols and initial curriculum designs.</p></article></div><a class="hub-link" href="https://drive.google.com/drive/folders/0AO9mkGAsxe-6Uk9PVA" rel="noopener noreferrer" target="_blank">Shared Drive ↗</a><a class="hub-link" href="https://sites.google.com/schools.nyc.gov/gothamtechhighschool/home" rel="noopener noreferrer" target="_blank">Playbook ↗</a></section><div class="content-section">
+<div class="section-label">From Our Team</div>
+<h2 class="section-title">A Quick Hello</h2>
+<p class="section-subtitle">Before we dig in, we wanted to say hi and give you a sense of who we are, what this partnership is about, and why we're excited to do this work with you.</p>
+<div style="position:relative;width:100%;padding-top:56.25%;border-radius:16px;overflow:hidden;margin-top:24px;background:#0f1c2e;"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/mVvufpIwflI" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe></div>
+</div><div class="content-section">
+<div class="section-label">How We Work</div>
+<h2 class="section-title">What to Expect From Us</h2>
+<p class="section-subtitle">This isn't a consulting engagement where we hand you a binder and wish you luck.</p>
+<div class="values-grid">
+<div class="value-card">
+<div class="icon-circle">🤝</div>
+<h3>We Build With You</h3>
+<p>Your teachers and leaders shape every decision. We bring frameworks, facilitation, and broad experience implementing DEEDS in a range of settings. You bring the context and deep expertise on your school and community context.</p>
+</div>
+<div class="value-card">
+<div class="icon-circle">🔍</div>
+<h3>Evidence First</h3>
+<p>No guessing. Every design choice starts with what we actually see and hear in classrooms, surveys, and conversations, combined with what research tells us about the science of learning and development.</p>
+</div>
+<div class="value-card">
+<div class="icon-circle">📝</div>
+<h3>Drafts Before Finals</h3>
+<p>You'll see our work early and often. We build in feedback loops at every stage so that there are no surprises.</p>
+</div>
+<div class="value-card">
+<div class="icon-circle">🏆</div>
+<h3>It's Yours</h3>
+<p>Everything we create is meant to help the Gotham Tech team be sustainable over time — building internal capacity, shared expectations, and systems that strengthen the work year over year.</p>
+</div>
+</div>
+</div><div class="content-section" style="background:#fff;">
+<div class="section-label">Research &amp; Frameworks</div>
+<h2 class="section-title" style="margin-bottom:24px;">Foundational Resources</h2>
+<div class="resource-list">
+<a class="resource-card" href="https://transcendeducation.org/designing-for-learning-resources/" rel="noopener noreferrer" target="_blank">
+<div class="resource-icon" style="background:var(--teal-soft); color:var(--teal-dim);">🧠</div>
+<div class="resource-info">
+<div class="resource-title">Science of Learning and Development</div>
+<div class="resource-desc">Transcend's resource hub on designing for learning — research, frameworks, and tools grounded in the science of how people learn and develop.</div>
+<div class="resource-meta"><span class="resource-type">transcendeducation.org</span></div>
+</div>
+<div class="resource-arrow">→</div>
+</a>
+<a class="resource-card" href="#" onclick="event.preventDefault(); document.getElementById('cfi-modal').classList.add('open'); document.body.style.overflow='hidden';">
+<div class="resource-icon" style="background:#ede9fe; color:#7c3aed;">🏗️</div>
+<div class="resource-info">
+<div class="resource-title">Conditions for Innovation</div>
+<div class="resource-desc">The five community conditions — Conviction, Clarity, Capacity, Coalition, and Culture — that support effective and sustainable innovation in learning environments.</div>
+<div class="resource-meta"><span class="resource-type">Framework</span></div>
+</div>
+<div class="resource-arrow">→</div>
+</a>
+<a class="resource-card" href="https://transcendeducation.org/leaps-extraordinary-learning/?gad_source=1&amp;gad_campaignid=20954156116&amp;gbraid=0AAAAADcbunU2aEoqTWN5-BTumNlPjIcPz&amp;gclid=CjwKCAjwspPOBhB9EiwATFbi5Cc7rbtaa1_qRW313LjfdxJa0rbouoTPRWLYfg-5Z6_B0GZQ4SUxqxoCg6sQAvD_BwE" rel="noopener noreferrer" target="_blank">
+<div class="resource-icon" style="background:var(--teal-soft); color:var(--teal-dim);">📖</div>
+<div class="resource-info">
+<div class="resource-title">LEAPS Toward Extraordinary Learning for All</div>
+<div class="resource-desc">Transcend's framework for what extraordinary learning environments look like — the foundation for LEAPS survey design and school transformation work.</div>
+<div class="resource-meta"><span class="resource-type">transcendeducation.org</span></div>
+</div>
+<div class="resource-arrow">→</div>
+</a>
+<a class="resource-card" href="https://drive.google.com/file/d/1jQIjNF9vm6xFaUi45iGU-z3_JdxnLaBJ/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+<div class="resource-icon" style="background:var(--teal-soft); color:var(--teal-dim);">🏫</div>
+<div class="resource-info">
+<div class="resource-title">Transcend School and System Elements</div>
+<div class="resource-desc">An overview of the key elements Transcend uses to help schools and systems design for extraordinary, equitable learning.</div>
+<div class="resource-meta"><span class="resource-type">Google Drive</span></div>
+</div>
+<div class="resource-arrow">→</div>
+</a>
+</div>
+</div></div>
+<!-- ═══ RESOURCE DROP PAGE ═══ -->
 
 <!-- ═══ EVENT MODAL ═══ -->
-<div class="modal-overlay" id="eventModal" onclick="if(event.target===this)closeModal()">
-  <div class="modal">
-    <button class="modal-close" onclick="closeModal()">✕</button>
-    <div class="modal-date" id="modalDate"></div>
-    <div class="modal-title" id="modalTitle"></div>
-    <div class="modal-badge" id="modalBadge"></div><span class="modal-owner" id="modalOwner" style="display:none;"></span>
-    <div class="modal-desc" id="modalDesc"></div>
-    <div id="modalPrepSection">
-      <div class="modal-section-label" id="modalPrepLabel"></div>
-      <ul class="modal-items" id="modalItems"></ul>
-    </div>
-    <div id="modalBtnSection" style="display:none;">
-      <button class="modal-btn" id="modalBtn" onclick="handleModalBtn()">
-        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="#fff" stroke-width="2"/></svg>
-        <span id="modalBtnText"></span>
-      </button>
-    </div>
-    <div id="modalNoteSection" style="display:none; margin-top:20px; padding:14px 18px; background:#faf8f5; border-radius:10px; border-left:3px solid var(--gold);">
-      <p id="modalNote" style="font-size:13px; color:var(--text-mid); line-height:1.6; margin:0; font-style:italic;"></p>
-    </div>
-    <div class="modal-gcal">
-      <a class="gcal-btn" id="modalGcalBtn" href="#" target="_blank" onclick="event.preventDefault(); openGcalFromEvent(currentEventId);">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-        Add to Google Calendar
-      </a>
-    </div>
-  </div>
-</div>
 
 <!-- ═══ CONDITIONS FOR INNOVATION MODAL ═══ -->
 <div class="modal-overlay" id="cfi-modal" onclick="if(event.target===this){this.classList.remove('open');document.body.style.overflow='';}">
-  <div class="modal" style="max-width:680px;">
-    <button class="modal-close" onclick="document.getElementById('cfi-modal').classList.remove('open');document.body.style.overflow='';">✕</button>
-    <div style="font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--teal-dim); margin-bottom:8px;">Transcend Framework</div>
-    <div class="modal-title" style="font-size:26px; margin-bottom:20px;">Conditions for Innovation</div>
-
-    <div style="display:flex; flex-direction:column; gap:18px;">
-      <div style="background:#faf8f5; border-radius:12px; padding:20px; border-left:4px solid #8b5cf6;">
-        <div style="font-family:'Playfair Display',serif; font-weight:700; font-size:17px; color:var(--text); margin-bottom:6px;">Conviction</div>
-        <div style="font-size:13px; color:var(--text-mid); line-height:1.6;">A deep and sustaining belief in the importance and potential of the work being undertaken that fuels engagement and ensures it is prioritized. Includes conviction in the potential of all young people, in a vision of extraordinary learning, to engage in a community-based process, and through prioritization.</div>
-      </div>
-      <div style="background:#faf8f5; border-radius:12px; padding:20px; border-left:4px solid var(--teal);">
-        <div style="font-family:'Playfair Display',serif; font-weight:700; font-size:17px; color:var(--text); margin-bottom:6px;">Clarity</div>
-        <div style="font-size:13px; color:var(--text-mid); line-height:1.6;">A comprehensive and crisp understanding of the work ahead that provides direction and a path forward. Includes clarity in the current state, in vision, and in the journey path.</div>
-      </div>
-      <div style="background:#faf8f5; border-radius:12px; padding:20px; border-left:4px solid var(--coral);">
-        <div style="font-family:'Playfair Display',serif; font-weight:700; font-size:17px; color:var(--text); margin-bottom:6px;">Capacity</div>
-        <div style="font-size:13px; color:var(--text-mid); line-height:1.6;">The support of personnel and time required to successfully carry out the work. Includes capacity in skills and capabilities, in time and bandwidth, and through continuity of people in key roles.</div>
-      </div>
-      <div style="background:#faf8f5; border-radius:12px; padding:20px; border-left:4px solid var(--gold);">
-        <div style="font-family:'Playfair Display',serif; font-weight:700; font-size:17px; color:var(--text); margin-bottom:6px;">Coalition</div>
-        <div style="font-size:13px; color:var(--text-mid); line-height:1.6;">The investment of a committed group of stakeholders who are helping the work become a sustained success. Includes coalition with students and families, educators and school administrators, district staff, and others within and beyond the community.</div>
-      </div>
-      <div style="background:#faf8f5; border-radius:12px; padding:20px; border-left:4px solid var(--navy);">
-        <div style="font-family:'Playfair Display',serif; font-weight:700; font-size:17px; color:var(--text); margin-bottom:6px;">Culture</div>
-        <div style="font-size:13px; color:var(--text-mid); line-height:1.6;">Values, norms, and practices that support effective and sustainable innovation and learning for all. Includes a culture of trust and mutual respect, of collective practice, and of learning and innovation.</div>
-      </div>
-    </div>
-  </div>
+<div class="modal" style="max-width:680px;">
+<button class="modal-close" onclick="document.getElementById('cfi-modal').classList.remove('open');document.body.style.overflow='';">✕</button>
+<div style="font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--teal-dim); margin-bottom:8px;">Transcend Framework</div>
+<div class="modal-title" style="font-size:26px; margin-bottom:20px;">Conditions for Innovation</div>
+<div style="display:flex; flex-direction:column; gap:18px;">
+<div style="background:#faf8f5; border-radius:12px; padding:20px; border-left:4px solid #8b5cf6;">
+<div style="font-family:'Playfair Display',serif; font-weight:700; font-size:17px; color:var(--text); margin-bottom:6px;">Conviction</div>
+<div style="font-size:13px; color:var(--text-mid); line-height:1.6;">A deep and sustaining belief in the importance and potential of the work being undertaken that fuels engagement and ensures it is prioritized. Includes conviction in the potential of all young people, in a vision of extraordinary learning, to engage in a community-based process, and through prioritization.</div>
 </div>
-
+<div style="background:#faf8f5; border-radius:12px; padding:20px; border-left:4px solid var(--teal);">
+<div style="font-family:'Playfair Display',serif; font-weight:700; font-size:17px; color:var(--text); margin-bottom:6px;">Clarity</div>
+<div style="font-size:13px; color:var(--text-mid); line-height:1.6;">A comprehensive and crisp understanding of the work ahead that provides direction and a path forward. Includes clarity in the current state, in vision, and in the journey path.</div>
+</div>
+<div style="background:#faf8f5; border-radius:12px; padding:20px; border-left:4px solid var(--coral);">
+<div style="font-family:'Playfair Display',serif; font-weight:700; font-size:17px; color:var(--text); margin-bottom:6px;">Capacity</div>
+<div style="font-size:13px; color:var(--text-mid); line-height:1.6;">The support of personnel and time required to successfully carry out the work. Includes capacity in skills and capabilities, in time and bandwidth, and through continuity of people in key roles.</div>
+</div>
+<div style="background:#faf8f5; border-radius:12px; padding:20px; border-left:4px solid var(--gold);">
+<div style="font-family:'Playfair Display',serif; font-weight:700; font-size:17px; color:var(--text); margin-bottom:6px;">Coalition</div>
+<div style="font-size:13px; color:var(--text-mid); line-height:1.6;">The investment of a committed group of stakeholders who are helping the work become a sustained success. Includes coalition with students and families, educators and school administrators, district staff, and others within and beyond the community.</div>
+</div>
+<div style="background:#faf8f5; border-radius:12px; padding:20px; border-left:4px solid var(--navy);">
+<div style="font-family:'Playfair Display',serif; font-weight:700; font-size:17px; color:var(--text); margin-bottom:6px;">Culture</div>
+<div style="font-size:13px; color:var(--text-mid); line-height:1.6;">Values, norms, and practices that support effective and sustainable innovation and learning for all. Includes a culture of trust and mutual respect, of collective practice, and of learning and innovation.</div>
+</div>
+</div>
+</div>
+</div>
 </div><!-- end .main -->
-
 <!-- ═══ JAVASCRIPT ═══ -->
 
-
-<script>
-
-function showPage(id) {
-  document.querySelectorAll('.page').forEach(function(p){p.classList.remove('active');});
-  var target=document.getElementById(id);
-  if(target)target.classList.add('active');
-  var links=document.querySelectorAll('.sidebar a');
-  var navMap={welcome:0,team:1,executive:2,phase1:3,phase2:4,phase3:5,phase4:6,resources:7,resourcedrop:8};
-  links.forEach(function(a,i){a.classList.toggle('active',i===navMap[id]);});
-  document.querySelector('.sidebar').classList.remove('open');
-  window.scrollTo(0,0);
-}
-var EVENTS={
-  launch:{date:'Monday, March 3',title:'Partnership Launch',badge:'milestone',owner:'Jeremy',desc:'Gotham Tech introduces the Transcend partnership to staff. This is the official kickoff.',prepLabel:'TO PREPARE',items:['Prepare internal talking points about the partnership (Luis)','Plan a brief all-staff moment to introduce the work (Luis)','Share the partnership hub link with your leadership team (Luis)'],btn:'Draft Agenda & Talking Points'},
-  surveys:{date:'Thursday, March 13',title:'LEAPS Survey + Staff Conditions Survey Due',badge:'milestone',owner:'Sarah',desc:'Both surveys are due today. The LEAPS survey establishes a baseline picture of the learner experience. The Staff Conditions Survey captures teacher and staff perspectives on school culture, instructional coherence, and professional conditions.',prepLabel:'TO PREPARE',items:['Identify which classes will take the LEAPS survey and block time','Brief teachers on what the surveys are and why they matter','Plan for about 20-25 minutes of class time per group','Ensure all staff have completed the Staff Conditions Survey']},
-  selectteam:{date:'Wednesday, March 19',title:'Select Design Team',badge:'milestone',owner:'Jeremy',desc:'Together, we finalize the Teacher Design Team.',prepLabel:'TO PREPARE',items:['Confirm your list of 4-6 teacher leaders','Consider representation across grades, content areas, and experience levels','Plan how you will invite and communicate the role to selected teachers']},
-  blueprint:{date:'Thursday, March 27',title:'Current State Blueprint Delivered',badge:'milestone',owner:'Sarah',desc:'The big deliverable for Phase 1. This document synthesizes everything we learned.',prepLabel:'WHAT TO EXPECT',items:['A comprehensive but readable document','Clear strengths to build on and gaps to address','LEAPS baseline data and Staff Conditions Survey findings','Recommendations that directly inform Phase 2 playbook design']},
-  phasememo:{date:'Monday, March 30',title:'End of Phase 1 Memo',badge:'milestone',owner:'Jeremy, Sarah & Jenn',desc:'A brief, clear summary of what was accomplished in Phase 1.',prepLabel:'WHAT TO EXPECT',items:['Summary of Phase 1 activities and milestones completed','Key findings from the Current State Blueprint','Overview of the Design Team and their role going forward','Preview of Phase 2 scope and timeline']}
-};
-var currentEventId=null;
-function openEvent(id){
-  var e=EVENTS[id];if(!e)return;currentEventId=id;
-  document.getElementById('modalDate').textContent=e.date;
-  document.getElementById('modalTitle').textContent=e.title;
-  var badge=document.getElementById('modalBadge');
-  badge.textContent=e.badge==='joint'?'JOINT':e.badge==='transcend'?'TRANSCEND':e.badge==='gotham'?'GOTHAM TECH':'MILESTONE';
-  badge.className='modal-badge '+e.badge;
-  var owner=document.getElementById('modalOwner');
-  if(e.owner){owner.textContent=e.owner;owner.style.display='inline-block';}else{owner.style.display='none';}
-  document.getElementById('modalDesc').textContent=e.desc;
-  document.getElementById('modalPrepLabel').textContent=e.prepLabel;
-  var ul=document.getElementById('modalItems');ul.innerHTML='';
-  e.items.forEach(function(item){var li=document.createElement('li');li.textContent=item;ul.appendChild(li);});
-  var btnSection=document.getElementById('modalBtnSection');
-  if(e.btn){document.getElementById('modalBtnText').textContent=e.btn;btnSection.style.display='block';}else{btnSection.style.display='none';}
-  var noteSection=document.getElementById('modalNoteSection');
-  if(e.note){document.getElementById('modalNote').textContent=e.note;noteSection.style.display='block';}else{noteSection.style.display='none';}
-  document.getElementById('eventModal').classList.add('open');
-  document.body.style.overflow='hidden';
-}
-function closeModal(){document.getElementById('eventModal').classList.remove('open');document.body.style.overflow='';}
-function handleModalBtn(){alert('Coming soon.');}
-function openGcalFromEvent(eventId){
-  var e=EVENTS[eventId];if(!e)return;
-  var dateMap={'Monday, March 3':'20260303','Thursday, March 13':'20260313','Wednesday, March 19':'20260319','Thursday, March 27':'20260327','Monday, March 30':'20260330'};
-  var d=dateMap[e.date]||'20260301';
-  var y=parseInt(d.slice(0,4)),m=parseInt(d.slice(4,6))-1,day=parseInt(d.slice(6,8));
-  var next=new Date(y,m,day+1);
-  var nd=next.getFullYear()+String(next.getMonth()+1).padStart(2,'0')+String(next.getDate()).padStart(2,'0');
-  var params=new URLSearchParams({action:'TEMPLATE',text:e.title+' \u2014 Gotham Tech \u00d7 Transcend',dates:d+'/'+nd,details:e.desc});
-  window.open('https://calendar.google.com/calendar/render?'+params.toString(),'_blank');
-}
-function showTab(id){
-  document.querySelectorAll('.chtab-panel').forEach(function(p){p.style.display='none';});
-  document.querySelectorAll('.chtab').forEach(function(t){t.classList.remove('active');});
-  document.getElementById('panel-'+id).style.display='block';
-  document.getElementById('tab-'+id).classList.add('active');
-}
-function showTab2(id){
-  document.querySelectorAll('[id^="panel2-"]').forEach(function(p){p.style.display='none';});
-  document.querySelectorAll('[id^="tab2-"]').forEach(function(t){t.classList.remove('active');});
-  document.getElementById('panel2-'+id).style.display='block';
-  document.getElementById('tab2-'+id).classList.add('active');
-}
-var SHEET_ID='2PACX-1vT7AGjwuVFIGYexaaUFVKR0e1kTEa_ECvmaMQdZnvWEHTQRp4tO6A3k5_tIsRLd51Y2gpWeCdf-ghE2';
-function csvUrl(gid){return 'https://docs.google.com/spreadsheets/d/e/'+SHEET_ID+'/pub?gid='+gid+'&single=true&output=csv';}
-function parseCSV(text){
-  var rows=[];var lines=text.split('\n');
-  for(var l=0;l<lines.length;l++){
-    var line=lines[l];if(!line.trim())continue;
-    var cols=[],cur='',inQ=false;
-    for(var i=0;i<line.length;i++){
-      var c=line[i];
-      if(c==='"'){inQ=!inQ;}else if(c===','&&!inQ){cols.push(cur.trim());cur='';}else{cur+=c;}
-    }
-    cols.push(cur.trim());rows.push(cols);
-  }
-  return rows;
-}
-function buildTable(rows,prefix){
-  var loading=document.getElementById('loading'+prefix);
-  var container=document.getElementById('table'+prefix);
-  if(!rows||rows.length<2){if(loading)loading.textContent='No tasks found.';return;}
-  if(loading)loading.style.display='none';
-  var headers=rows[0];
-  var html='<table><thead><tr>';
-  headers.forEach(function(h){html+='<th>'+h+'</th>';});
-  html+='</tr></thead><tbody>';
-  for(var i=1;i<rows.length;i++){
-    var row=rows[i];
-    if(row.every(function(c){return !c;}))continue;
-    html+='<tr>';
-    row.forEach(function(cell,j){
-      var upper=cell.toUpperCase();
-      var isDone=upper==='TRUE'||upper==='YES'||cell==='\u2713';
-      var isStatus=headers[j]&&headers[j].toLowerCase().includes('status');
-      if(isStatus){html+='<td><span class="'+(isDone?'check-yes':'check-no')+'">'+(isDone?'\u2713':'\u25cb')+'</span></td>';}
-      else{html+='<td>'+cell+'</td>';}
-    });
-    html+='</tr>';
-  }
-  html+='</tbody></table>';
-  container.innerHTML=html;
-}
-var SHEET_TABS={gt:'0',sarah:'808390947',jeremy:'399640131',jenn:'188315842'};
-var SHEET_TABS2={gt:'1789167953',sarah:'1879702839',jeremy:'1002147307',jenn:'1681109109'};
-function loadSheetTab(id){
-  fetch(csvUrl(SHEET_TABS[id])).then(function(r){return r.text();}).then(function(text){buildTable(parseCSV(text),'-'+id);}).catch(function(){document.getElementById('loading-'+id).textContent='Could not load tasks.';});
-}
-function loadSheetTab2(id){
-  fetch(csvUrl(SHEET_TABS2[id])).then(function(r){return r.text();}).then(function(text){buildTable(parseCSV(text),'2-'+id);}).catch(function(){document.getElementById('loading2-'+id).textContent='Could not load tasks.';});
-}
-document.addEventListener('DOMContentLoaded',function(){
-  Object.keys(SHEET_TABS).forEach(function(id){loadSheetTab(id);});
-  Object.keys(SHEET_TABS2).forEach(function(id){loadSheetTab2(id);});
-});
-
-</script>
-</body>
+<script>const aliases={phase1:'resources',phase2:'resources',resourcedrop:'team'};function showPage(id){id=aliases[id]||id;let target=document.getElementById(id);if(!target||!target.classList.contains('page'))target=document.getElementById('welcome');document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p===target));document.querySelectorAll('[data-page]').forEach(a=>{let active=a.dataset.page===target.id;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.querySelector('.sidebar').classList.remove('open');document.querySelector('.mobile-toggle').setAttribute('aria-expanded','false');window.scrollTo(0,0)}function route(){showPage(location.hash.slice(1)||'welcome')}window.addEventListener('hashchange',route);route();document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.modal-overlay.open').forEach(m=>m.classList.remove('open'));document.body.style.overflow='';document.querySelector('.sidebar').classList.remove('open');document.querySelector('.mobile-toggle').setAttribute('aria-expanded','false')}});</script></body>
 </html>
